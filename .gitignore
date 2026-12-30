@@ -1,0 +1,30 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.Python
+build/
+dist/
+venv/
+.venv/
+Backend/venv/
+
+# Local tooling and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Agent tooling state and downloaded agent skills
+.agents/
+.claude/
+Backend/.agents/
+Backend/.claude/
+
